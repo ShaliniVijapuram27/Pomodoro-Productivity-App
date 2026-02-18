@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pomodoro Productivity App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🍅 Pomodoro Productivity App</h1>
+
+<div class="container">
+
+    <!-- Timer Section -->
+    <div class="card">
+        <h2>Timer</h2>
+        <div id="timer">25:00</div>
+
+        <div class="buttons">
+            <button onclick="startTimer()">Start</button>
+            <button onclick="pauseTimer()">Pause</button>
+            <button onclick="resetTimer()">Reset</button>
+        </div>
+
+        <div class="mode-buttons">
+            <button onclick="setMode(25)">Work</button>
+            <button onclick="setMode(5)">Short Break</button>
+            <button onclick="setMode(15)">Long Break</button>
+        </div>
+    </div>
+
+    <!-- Task Manager -->
+    <div class="card">
+        <h2>Tasks</h2>
+
+        <input type="text" id="taskInput" placeholder="Enter task">
+        <button onclick="addTask()">Add Task</button>
+
+        <ul id="taskList"></ul>
+    </div>
+
+    <!-- Analytics -->
+    <div class="card">
+        <h2>Analytics</h2>
+        <p>Sessions Completed: <span id="sessions">0</span></p>
+        <p>Total Focus Time: <span id="focusTime">0</span> mins</p>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
